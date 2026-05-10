@@ -33,7 +33,6 @@ API_Clima/
 │   ├── __init__.py
 │   ├── unit_tests.py                # Testes unitários
 │   └── integration_tests.py         # Testes de integração
-│
 ```
 
 ## Pré-requisitos
@@ -61,7 +60,6 @@ Crie um arquivo `.env` na raiz do projeto com as seguintes variáveis:
 
 ```env
 API_KEY=sua_chave_api_aqui
-CIDADE=São Paulo
 ```
 
 ## Como Usar
@@ -73,12 +71,11 @@ python main.py
 ```
 
 A aplicação irá:
-1. Solicitar a cidade (ou usar a padrão configurada)
-2. Solicitar a chave da API (ou usar a variável de ambiente)
-3. Extrair dados de clima da API
-4. Transformar os dados obtidos
-5. Exibir os dados na tela
-6. Armazenar os dados no banco de dados SQLite
+1. Solicitar a cidade
+2. Extrair dados de clima da API
+3. Transformar os dados obtidos
+4. Exibir os dados na tela
+5. Armazenar os dados no banco de dados SQLite
 
 ## Testes
 
@@ -207,7 +204,6 @@ A aplicação possui testes cobrindo:
 3. **Qualidade de Código**: Lint, formatação, análise de tipos, CI/CD
 4. **Banco de Dados**: Constraints, índices, prevenção de duplicidade
 5. **Observabilidade**: Logging estruturado, CLI melhorada, exportação de dados
-
 
 ## Licença
 
