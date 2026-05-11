@@ -1,7 +1,6 @@
-import pytest
-import sqlite3
 from unittest.mock import Mock, patch, MagicMock
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timezone
+
 
 from src import extract, load, output
 from src.transform import calcular_horario_local, filtrar_dados
@@ -193,7 +192,7 @@ class TestDatabase:
             
             conexao, cursor = database.configurar_banco_dados()
             
-            mock_connect.assert_called_once_with('weather.db')
+            mock_connect.assert_called_once_with('data/weather.db')
             assert conexao == mock_conexao
             assert cursor == mock_cursor
 
