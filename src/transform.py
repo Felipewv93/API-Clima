@@ -1,6 +1,4 @@
 from datetime import datetime, timezone, timedelta
-from src.extract import obter_dados_clima
-
 
 def filtrar_dados(dados):
 

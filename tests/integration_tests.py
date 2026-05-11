@@ -1,11 +1,10 @@
 import pytest
 import sqlite3
-import os
-from unittest.mock import Mock, patch
-from datetime import datetime, timezone
+from unittest.mock import Mock
+from datetime import datetime
 
 from src import extract, transform, load, output
-from model import database, table_clima
+from model import table_clima
 
 
 class TestFluxoIntegrado:
